@@ -1,0 +1,1633 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samuel Fagundes — QA Engineer, Analista de Sistemas e Desenvolvedor SaaS. Testes, homologação, suporte técnico, IA e produtos digitais." />
+  <meta property="og:title" content="Samuel Fagundes | QA Engineer & SaaS Developer" />
+  <meta property="og:image" content="profile.jpg" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+
+
+  <title>Samuel Fagundes | QA Engineer & SaaS Developer</title>
+  <style>
+    :root {
+      --bg: #f5f3ee;
+      --surface: #edeae3;
+      --card: #ffffff;
+      --text: #1a1814;
+      --text-muted: #6b6660;
+      --primary: #1a1814;
+      --accent: #6d28d9;
+      --accent-light: #ede9fe;
+      --border: #d8d4cc;
+      --nav-bg: rgba(245, 243, 238, 0.92);
+    }
+
+    [data-theme="dark"] {
+      --bg: #111010;
+      --surface: #1a1918;
+      --card: #221f1e;
+      --text: #f0ece6;
+      --text-muted: #9a9490;
+      --primary: #f0ece6;
+      --accent: #7c3aed;
+      --accent-light: #2e1065;
+      --border: #2e2b29;
+      --nav-bg: rgba(17, 16, 16, 0.92);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      transition: background 0.4s, color 0.4s;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: var(--nav-bg);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+      transition: all 0.3s;
+    }
+
+    .nav__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--text);
+      letter-spacing: -0.5px;
+    }
+
+    .logo span { color: var(--accent); }
+
+    .nav__links {
+      display: flex;
+      align-items: center;
+      gap: 2.5rem;
+      list-style: none;
+    }
+
+    .nav__links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: color 0.3s;
+      letter-spacing: 0.5px;
+    }
+
+    .nav__links a:hover { color: var(--text); }
+
+    .nav__cta {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .btn-theme {
+      width: 38px; height: 38px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      transition: all 0.3s;
+    }
+
+    .btn-theme:hover { border-color: var(--accent); color: var(--accent); }
+
+    .btn-nav {
+      padding: 0.55rem 1.4rem;
+      background: var(--text);
+      color: var(--bg);
+      border-radius: 100px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .btn-nav:hover { background: var(--accent); }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero__bg {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 80% 30%, var(--accent-light) 0%, transparent 60%),
+        radial-gradient(ellipse 40% 40% at 10% 70%, var(--surface) 0%, transparent 60%);
+      z-index: 0;
+    }
+
+    .hero__grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--border) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border) 1px, transparent 1px);
+      background-size: 60px 60px;
+      opacity: 0.35;
+      z-index: 0;
+    }
+
+    .hero__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 4rem 2rem;
+      display: grid;
+      grid-template-columns: 1fr 420px;
+      gap: 5rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 1rem;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero__badge::before {
+      content: '';
+      width: 7px; height: 7px;
+      background: var(--accent);
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.8); }
+    }
+
+    .hero__name {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(3rem, 6vw, 5.5rem);
+      font-weight: 800;
+      line-height: 0.95;
+      letter-spacing: -2px;
+      color: var(--text);
+      margin-bottom: 1rem;
+    }
+
+    .hero__name em {
+      font-style: normal;
+      color: var(--accent);
+      display: block;
+    }
+
+    .hero__role {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      font-weight: 400;
+      margin-bottom: 2rem;
+      max-width: 520px;
+    }
+
+    .hero__role strong { color: var(--text); font-weight: 600; }
+
+    .hero__desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+      max-width: 480px;
+      margin-bottom: 2.5rem;
+      line-height: 1.8;
+    }
+
+    .hero__actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      padding: 0.85rem 2rem;
+      background: var(--text);
+      color: var(--bg);
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary:hover { background: var(--accent); transform: translateY(-2px); }
+
+    .btn-outline {
+      padding: 0.85rem 2rem;
+      background: transparent;
+      color: var(--text);
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1.5px solid var(--border);
+      cursor: pointer;
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-outline:hover { border-color: var(--text); transform: translateY(-2px); }
+
+    .hero__stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat__num {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .stat__label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    /* Hero Image */
+    .hero__image-wrap {
+      position: relative;
+    }
+
+    .hero__image-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1;
+      max-width: 380px;
+      margin: 0 auto;
+    }
+
+    .hero__image-frame::before {
+      content: '';
+      position: absolute;
+      inset: -12px;
+      border: 2px dashed var(--accent);
+      border-radius: 50%;
+      animation: spin 30s linear infinite;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .hero__image-frame::after {
+      content: 'QA · TESTES · QUALIDADE · SUPORTE · ';
+      position: absolute;
+      inset: -38px;
+      border-radius: 50%;
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 3.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: spin-text 20s linear infinite;
+    }
+
+    @keyframes spin-text { to { transform: rotate(360deg); } }
+
+    .hero__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 8px solid var(--bg);
+      box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+      position: relative;
+      z-index: 1;
+      transition: all 0.5s;
+    }
+
+    .hero__img:hover {
+      transform: scale(1.03);
+      border-color: var(--accent);
+    }
+
+    .hero__tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 2rem;
+      justify-content: center;
+    }
+
+    .tag {
+      padding: 0.4rem 0.9rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      transition: all 0.3s;
+    }
+
+    .tag:hover { background: var(--accent-light); border-color: var(--accent); color: var(--accent); }
+
+    /* ── SEÇÃO SOBRE ── */
+    .section {
+      padding: 7rem 2rem;
+    }
+
+    .section__inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .section__label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.2rem;
+    }
+
+    .section__label::before {
+      content: '';
+      width: 24px; height: 2px;
+      background: var(--accent);
+    }
+
+    .section__title {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      color: var(--text);
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ── EXPERIÊNCIA TIMELINE ── */
+    #sobre { background: var(--surface); }
+
+    .sobre__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+      margin-top: 3rem;
+    }
+
+    .sobre__text p {
+      color: var(--text-muted);
+      margin-bottom: 1.2rem;
+      font-size: 1.05rem;
+      line-height: 1.8;
+    }
+
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 8px; bottom: 8px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--accent), transparent);
+    }
+
+    .timeline__item {
+      position: relative;
+      margin-bottom: 2.5rem;
+      padding-left: 1.5rem;
+    }
+
+    .timeline__item::before {
+      content: '';
+      position: absolute;
+      left: -2.5rem;
+      top: 8px;
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--bg);
+    }
+
+    .timeline__period {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline__role {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.2rem;
+    }
+
+    .timeline__company {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 0.7rem;
+    }
+
+    .timeline__desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* ── HABILIDADES ── */
+    #habilidades { background: var(--bg); }
+
+    .skills__grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .skill__card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 2rem;
+      transition: all 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .skill__card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s;
+    }
+
+    .skill__card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); }
+    .skill__card:hover::before { transform: scaleX(1); }
+
+    .skill__icon {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+    }
+
+    .skill__name {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+    }
+
+    .skill__desc {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .skill__bar {
+      margin-top: 1rem;
+      height: 4px;
+      background: var(--surface);
+      border-radius: 100px;
+      overflow: hidden;
+    }
+
+    .skill__fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), #8b5cf6);
+      border-radius: 100px;
+      transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    /* ── PROJETOS ── */
+    #projetos { background: var(--surface); }
+
+    .projects__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    .project__card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      transition: all 0.4s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project__card:hover { transform: translateY(-8px); box-shadow: 0 25px 50px rgba(0,0,0,0.1); }
+
+    .project__img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      color: var(--border);
+    }
+
+    .project__body {
+      padding: 1.8rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project__type {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+
+    .project__title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 0.7rem;
+      color: var(--text);
+    }
+
+    .project__desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      flex: 1;
+    }
+
+    .project__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .project__stack {
+      display: flex;
+      gap: 0.4rem;
+      flex-wrap: wrap;
+    }
+
+    .stack__chip {
+      padding: 0.25rem 0.7rem;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 100px;
+      font-size: 0.72rem;
+      font-weight: 600;
+    }
+
+    .project__link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: color 0.3s;
+    }
+
+    .project__link:hover { color: var(--accent); }
+
+
+
+    /* ── SAAS / PRODUTO ── */
+    #saas { background: var(--bg); }
+
+    .saas__panel {
+      margin-top: 3rem;
+      display: grid;
+      grid-template-columns: 1fr 0.9fr;
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .saas__main, .saas__mockup {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 2.2rem;
+      overflow: hidden;
+    }
+
+    .saas__main h3 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2rem;
+      letter-spacing: -1px;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    .saas__main p, .saas__item p, .mockup__row p {
+      color: var(--text-muted);
+      line-height: 1.8;
+    }
+
+    .saas__features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.8rem;
+    }
+
+    .saas__item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1rem;
+    }
+
+    .saas__item i {
+      color: var(--accent);
+      font-size: 1.4rem;
+      margin-bottom: .6rem;
+      display: inline-block;
+    }
+
+    .mockup__top {
+      display: flex;
+      gap: .5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .mockup__top span {
+      width: 11px;
+      height: 11px;
+      background: var(--border);
+      border-radius: 50%;
+    }
+
+    .mockup__row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .mockup__row strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: .3rem;
+    }
+
+    .mockup__bar {
+      height: 8px;
+      background: var(--border);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: .9rem;
+    }
+
+    .mockup__bar span {
+      display: block;
+      height: 100%;
+      width: 72%;
+      background: var(--accent);
+      border-radius: 999px;
+    }
+
+    /* ── CONTATO ── */
+    #contato {
+      background: var(--text);
+      color: var(--bg);
+      padding: 7rem 2rem;
+    }
+
+    [data-theme="dark"] #contato { background: var(--card); }
+
+    .contact__inner {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 6rem;
+      align-items: start;
+    }
+
+    .contact__label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1.2rem;
+    }
+
+    .contact__title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2.8rem;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      color: var(--bg);
+    }
+
+    [data-theme="dark"] .contact__title { color: var(--text); }
+
+    .contact__text {
+      color: rgba(245, 243, 238, 0.65);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+    }
+
+    [data-theme="dark"] .contact__text { color: var(--text-muted); }
+
+    .contact__links {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .contact__link {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      color: rgba(245, 243, 238, 0.75);
+      transition: color 0.3s;
+      font-size: 0.95rem;
+    }
+
+    [data-theme="dark"] .contact__link { color: var(--text-muted); }
+
+    .contact__link:hover { color: var(--accent); }
+
+    .contact__link i {
+      width: 38px; height: 38px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    /* Form */
+    .contact__form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+    }
+
+    .form__group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+
+    .form__label {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: rgba(245, 243, 238, 0.65);
+      letter-spacing: 0.5px;
+    }
+
+    [data-theme="dark"] .form__label { color: var(--text-muted); }
+
+    .form__input, .form__textarea {
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 0.9rem 1.2rem;
+      font-family: 'Manrope', sans-serif;
+      font-size: 0.95rem;
+      color: var(--bg);
+      transition: all 0.3s;
+      resize: none;
+    }
+
+    [data-theme="dark"] .form__input,
+    [data-theme="dark"] .form__textarea {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .form__input:focus, .form__textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: rgba(255,255,255,0.1);
+    }
+
+    .form__input::placeholder, .form__textarea::placeholder {
+      color: rgba(245,243,238,0.3);
+    }
+
+    .btn-send {
+      padding: 1rem 2rem;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-family: 'Manrope', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.3s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+    }
+
+    .btn-send:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(200,96,42,0.4); }
+    .btn-send:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+    #form-status {
+      font-size: 0.9rem;
+      font-weight: 600;
+      min-height: 1.5rem;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: #0a0a0a;
+      color: #888;
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.85rem;
+    }
+
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ── MOBILE MENU ── */
+    .menu-btn {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+      padding: 4px;
+    }
+
+    .menu-btn span {
+      width: 24px;
+      height: 2px;
+      background: var(--text);
+      transition: all 0.3s;
+      border-radius: 2px;
+    }
+
+    /* ── SCROLL REVEAL ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .hero__inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 3rem;
+      }
+
+      .hero__role, .hero__desc { margin-inline: auto; }
+      .hero__actions, .hero__stats { justify-content: center; }
+      .hero__image-frame { max-width: 280px; }
+
+      .sobre__grid,
+      .contact__inner,
+      .saas__panel { grid-template-columns: 1fr; gap: 3rem; }
+
+      .skills__grid { grid-template-columns: 1fr 1fr; }
+
+      .nav__links { display: none; }
+
+      .menu-btn { display: flex; }
+    }
+
+    @media (max-width: 600px) {
+      .skills__grid, .saas__features { grid-template-columns: 1fr; }
+      .hero__name { font-size: 3rem; }
+    }
+
+    /* ── MOBILE NAV ── */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--bg);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+    }
+
+    .mobile-nav.open { display: flex; }
+
+    .mobile-nav a {
+      font-family: 'Outfit', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--text);
+      transition: color 0.3s;
+    }
+
+    .mobile-nav a:hover { color: var(--accent); }
+
+    .mobile-close {
+      position: absolute;
+      top: 1.5rem; right: 2rem;
+      font-size: 1.5rem;
+      background: none;
+      border: none;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    /* Floating available badge */
+    .available-badge {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: #22c55e;
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 100px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 8px 25px rgba(34,197,94,0.4);
+      cursor: pointer;
+      z-index: 900;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    .available-badge::before {
+      content: '';
+      width: 8px; height: 8px;
+      background: white;
+      border-radius: 50%;
+      animation: pulse 1.5s infinite;
+    }
+
+#loader {
+      position: fixed;
+      inset: 0;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+      transition: opacity 0.6s ease, visibility 0.6s ease;
+    }
+    #loader.hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+    .loader__logo {
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 2rem;
+      letter-spacing: -1px;
+      margin-bottom: 2rem;
+      color: var(--text);
+    }
+    .loader__logo span { color: var(--accent); }
+    .loader__bar-track {
+      width: 180px;
+      height: 3px;
+      background: var(--border);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .loader__bar-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      border-radius: 99px;
+      animation: loadBar 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+/* Opcional: animação suave na barra */
+@keyframes progress {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+@keyframes loadBar {
+  from { width: 0%; }
+  to { width: 100%; }
+}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader__logo">Samuel<span>.</span></div>
+  <div class="loader__bar-track"><div class="loader__bar-fill"></div></div>
+</div>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-close" onclick="toggleMenu()"><i class="ri-close-line"></i></button>
+  <a href="#hero" onclick="toggleMenu()">Início</a>
+  <a href="#sobre" onclick="toggleMenu()">Sobre</a>
+  <a href="#habilidades" onclick="toggleMenu()">Habilidades</a>
+  <a href="#saas" onclick="toggleMenu()">SaaS</a>
+  <a href="#projetos" onclick="toggleMenu()">Projetos</a>
+  <a href="#contato" onclick="toggleMenu()">Contato</a>
+</div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav__inner">
+    <div class="logo">Samuel<span>.</span></div>
+    <ul class="nav__links">
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#habilidades">Habilidades</a></li>
+      <li><a href="#saas">SaaS</a></li>
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <div class="nav__cta">
+      <button class="btn-theme" id="themeBtn" aria-label="Tema"><i class="ri-moon-line"></i></button>
+      <a href="https://www.linkedin.com/in/samuel-felipe1/" target="_blank" class="btn-nav">LinkedIn <i class="ri-arrow-right-up-line"></i></a>
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero__bg"></div>
+  <div class="hero__grid"></div>
+  <div class="hero__inner">
+    <div class="hero__content reveal">
+      <div class="hero__badge">Disponível para oportunidades em QA, Suporte e Desenvolvimento</div>
+      <h1 class="hero__name">
+        Samuel
+        <em>Fagundes</em>
+      </h1>
+      <p class="hero__role"><strong>QA Engineer • Analista de Sistemas • Desenvolvedor SaaS</strong> — testes de sistemas, homologação, suporte técnico, prompts e soluções web modernas.</p>
+      <p class="hero__desc">
+        Bacharel em Ciência da Computação, pós-graduado em Desenvolvimento Multiplataforma e com experiência em suporte, QA e validação de sistemas. Estou desenvolvendo um SaaS para lanchonetes e novos produtos digitais, unindo qualidade, automação e visão de negócio.
+      </p>
+      <div class="hero__actions">
+        <button class="btn-primary" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">
+          <i class="ri-mail-send-line"></i> Fale comigo
+        </button>
+        <button class="btn-outline" onclick="baixarCV()">
+          <i class="ri-download-2-line"></i> Baixar CV
+        </button>
+      </div>
+      <div class="hero__stats">
+        <div>
+          <div class="stat__num">3+</div>
+          <div class="stat__label">Anos em tecnologia</div>
+        </div>
+        <div>
+          <div class="stat__num">SaaS</div>
+          <div class="stat__label">Produto em desenvolvimento</div>
+        </div>
+        <div>
+          <div class="stat__num">QA</div>
+          <div class="stat__label">Testes e homologação</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__image-wrap reveal">
+      <div class="hero__image-frame">
+        <img src="profile.jpg" alt="Samuel Fagundes — QA Engineer e Desenvolvedor SaaS" class="hero__img" />
+      </div>
+      <div class="hero__tags">
+        <span class="tag">🔍 Testes de Sistemas</span>
+        <span class="tag">🐛 Bug Report</span>
+        <span class="tag">📋 Homologação</span>
+        <span class="tag">🚀 SaaS</span>
+        <span class="tag">🤖 Prompts & IA</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE / EXPERIÊNCIA -->
+<section id="sobre" class="section">
+  <div class="section__inner">
+    <div class="section__label">Trajetória</div>
+    <h2 class="section__title">Experiência &<br>Formação</h2>
+    <div class="sobre__grid">
+      <div class="sobre__text reveal">
+        <p>Profissional com experiência em suporte técnico, testes de sistemas, homologação e análise de falhas. Minha vivência com usuários reais me ajuda a entender o impacto de cada bug no negócio e na operação.</p>
+        <p>Minha abordagem combina raciocínio analítico, documentação clara e visão de produto: não busco apenas encontrar erros, mas entender a causa, registrar evidências e contribuir para sistemas mais estáveis.</p>
+        <p>Além da atuação em QA e suporte, desenvolvo projetos web e estou criando um SaaS para lanchonetes, com foco em pedidos, automação e organização operacional.</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="timeline__item">
+          <div class="timeline__period">Abr/2025 → Atual</div>
+          <div class="timeline__role">Atendente de Suporte / Testes</div>
+          <div class="timeline__company">VisualSet Tecnologia</div>
+          <div class="timeline__desc">Diagnóstico técnico via acesso remoto, validação de funcionalidades, testes internos, reprodução de erros e registro de evidências para correção de bugs.</div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__period">Ago/2022 → Jun/2024</div>
+          <div class="timeline__role">Analista de Suporte</div>
+          <div class="timeline__company">Autbank Projetos</div>
+          <div class="timeline__desc">Homologação de ambientes de teste e produção, atendimento de clientes externos, consultas e análise de scripts SQL Server, suporte remoto via AnyDesk.</div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__period">2020 → 2023</div>
+          <div class="timeline__role">Ciências da Computação</div>
+          <div class="timeline__company">FMU — Faculdade Metropolitanas Unidas</div>
+          <div class="timeline__desc">Graduação com foco em desenvolvimento e sistemas de informação.</div>
+        </div>
+        <div class="timeline__item">
+          <div class="timeline__period">2024</div>
+          <div class="timeline__role">Pós-Graduação</div>
+          <div class="timeline__company">Descomplica</div>
+          <div class="timeline__desc">Multiplataformas de Aplicativos Móveis — visão ampliada de desenvolvimento mobile para atuação em QA.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HABILIDADES -->
+<section id="habilidades" class="section">
+  <div class="section__inner">
+    <div class="section__label">Competências</div>
+    <h2 class="section__title">O que eu entrego</h2>
+    <div class="skills__grid">
+      <div class="skill__card reveal">
+        <div class="skill__icon"><i class="ri-search-eye-line"></i></div>
+        <div class="skill__name">Testes de Sistemas</div>
+        <div class="skill__desc">Validação de fluxos, identificação de falhas, cenários críticos, testes funcionais e exploratórios.</div>
+        <div class="skill__bar"><div class="skill__fill" data-width="95" style="width:0"></div></div>
+      </div>
+      <div class="skill__card reveal">
+        <div class="skill__icon"><i class="ri-bug-line"></i></div>
+        <div class="skill__name">Reporte de Bugs</div>
+        <div class="skill__desc">Documentação clara e reprodutível de defeitos com evidências, passos e criticidade.</div>
+        <div class="skill__bar"><div class="skill__fill" data-width="90" style="width:0"></div></div>
+      </div>
+      <div class="skill__card reveal">
+        <div class="skill__icon"><i class="ri-checkbox-multiple-line"></i></div>
+        <div class="skill__name">Testes Funcionais</div>
+        <div class="skill__desc">Validação de regras de negócio, fluxos de usuário e critérios de aceite em diferentes cenários.</div>
+        <div class="skill__bar"><div class="skill__fill" data-width="88" style="width:0"></div></div>
+      </div>
+  
+      <div class="skill__card reveal">
+        <div class="skill__icon"><i class="ri-send-plane-line"></i></div>
+        <div class="skill__name">Prompts & IA</div>
+        <div class="skill__desc">Uso de IA para documentação técnica, análise de problemas, produtividade, organização e criação de soluções.</div>
+        <div class="skill__bar"><div class="skill__fill" data-width="60" style="width:0"></div></div>
+      </div>
+      <div class="skill__card reveal">
+        <div class="skill__icon"><i class="ri-task-line"></i></div>
+        <div class="skill__name">SaaS & Produto</div>
+        <div class="skill__desc">Construção de soluções digitais com visão de negócio, experiência do usuário e evolução contínua.</div>
+        <div class="skill__bar"><div class="skill__fill" data-width="75" style="width:0"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- SAAS / PRODUTO -->
+<section id="saas" class="section">
+  <div class="section__inner">
+    <div class="section__label">Produto em desenvolvimento</div>
+    <h2 class="section__title">SaaS para lanchonetes<br>e novos produtos digitais</h2>
+
+    <div class="saas__panel">
+      <div class="saas__main reveal">
+        <h3>SnackFlow — gestão inteligente para lanchonetes</h3>
+        <p>
+          Estou desenvolvendo um SaaS para lanchonetes com foco em atendimento, pedidos, organização de cardápio e automação operacional. A ideia é facilitar o fluxo entre cliente, balcão e cozinha, reduzindo erros e melhorando a experiência do negócio.
+        </p>
+
+        <div class="saas__features">
+          <div class="saas__item">
+            <i class="ri-restaurant-line"></i>
+            <strong>Pedidos organizados</strong>
+            <p>Fluxo simples para registrar, acompanhar e preparar pedidos.</p>
+          </div>
+          <div class="saas__item">
+            <i class="ri-whatsapp-line"></i>
+            <strong>Atendimento via WhatsApp</strong>
+            <p>Ideias de automação para facilitar o contato com clientes.</p>
+          </div>
+          <div class="saas__item">
+            <i class="ri-dashboard-line"></i>
+            <strong>Painel de gestão</strong>
+            <p>Visão clara para cardápio, pedidos, status e operação.</p>
+          </div>
+          <div class="saas__item">
+            <i class="ri-lightbulb-flash-line"></i>
+            <strong>Novos produtos</strong>
+            <p>Estou estudando e criando outras soluções SaaS para pequenos negócios.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="saas__mockup reveal">
+        <div class="mockup__top"><span></span><span></span><span></span></div>
+        <div class="mockup__row">
+          <strong>Pedido #024</strong>
+          <p>Combo artesanal + acompanhamento + bebida</p>
+          <div class="mockup__bar"><span></span></div>
+        </div>
+        <div class="mockup__row">
+          <strong>Status: Em preparo</strong>
+          <p>Pedido enviado para a cozinha e atualizado no painel.</p>
+        </div>
+        <div class="mockup__row">
+          <strong>Objetivo do produto</strong>
+          <p>Automatizar processos, reduzir falhas manuais e ajudar lanchonetes a venderem melhor.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJETOS -->
+<section id="projetos" class="section">
+  <div class="section__inner">
+    <div class="section__label">Portfólio</div>
+    <h2 class="section__title">Projetos em destaque</h2>
+    <div class="projects__grid">
+
+      <div class="project__card reveal">
+        <div class="project__img" style="background:var(--accent-light);display:flex;align-items:center;justify-content:center;">
+          <i class="ri-bug-2-line" style="font-size:4rem;color:var(--accent);"></i>
+        </div>
+        <div class="project__body">
+          <div class="project__type">SaaS · Produto</div>
+          <div class="project__title">SnackFlow — SaaS para Lanchonetes</div>
+          <p class="project__desc">Produto em desenvolvimento para gestão de pedidos, organização de cardápio, atendimento e automação operacional para lanchonetes e pequenos negócios.</p>
+          <div class="project__footer">
+            <div class="project__stack">
+              <span class="stack__chip">SaaS</span>
+              <span class="stack__chip">Produto</span>
+              <span class="stack__chip">Automação</span>
+            </div>
+            <a href="#saas" class="project__link">
+              Ver <i class="ri-arrow-right-up-line"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project__card reveal">
+        <div class="project__img" style="background:var(--surface);display:flex;align-items:center;justify-content:center;">
+          <i class="ri-window-line" style="font-size:4rem;color:var(--text-muted);"></i>
+        </div>
+        <div class="project__body">
+          <div class="project__type">Frontend · Portfólio</div>
+          <div class="project__title">Website de Portfólio Pessoal</div>
+          <p class="project__desc">Site pessoal desenvolvido do zero para apresentar projetos e habilidades. Responsivo, com suporte a modo escuro e animações CSS.</p>
+          <div class="project__footer">
+            <div class="project__stack">
+              <span class="stack__chip">HTML</span>
+              <span class="stack__chip">CSS</span>
+              <span class="stack__chip">JS</span>
+            </div>
+            <a href="#" class="project__link">Este site <i class="ri-arrow-right-up-line"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project__card reveal">
+        <div class="project__img" style="background:var(--surface);display:flex;align-items:center;justify-content:center;">
+          <i class="ri-checkbox-circle-line" style="font-size:4rem;color:var(--text-muted);"></i>
+        </div>
+        <div class="project__body">
+          <div class="project__type">Frontend · App</div>
+          <div class="project__title">Aplicativo To-Do List</div>
+          <p class="project__desc">Lista de tarefas simples e funcional com adição, remoção e marcação de itens. Interface limpa e responsiva.</p>
+          <div class="project__footer">
+            <div class="project__stack">
+              <span class="stack__chip">HTML</span>
+              <span class="stack__chip">CSS</span>
+              <span class="stack__chip">JS</span>
+            </div>
+            <a href="https://samuelfagundes22.github.io/lista-afazeres/" target="_blank" class="project__link">
+              Ver <i class="ri-arrow-right-up-line"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+            <a href="https://samuelfagundes22.github.io/Jogo-do-Mario/" target="_blank" class="project__link">
+              Jogar <i class="ri-arrow-right-up-line"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:3rem;">
+      <a href="https://github.com/samuelfagundes22" target="_blank" class="btn-outline" style="display:inline-flex;">
+        <i class="ri-github-fill"></i> Ver todos no GitHub
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="contact__inner">
+    <div class="reveal">
+      <div class="contact__label">Contato</div>
+      <h2 class="contact__title">Vamos trabalhar juntos?</h2>
+      <p class="contact__text">Estou aberto a oportunidades em QA, suporte técnico, análise de sistemas, desenvolvimento web e projetos SaaS. Se você busca alguém com visão analítica, prática com usuários reais e vontade de construir soluções, vamos conversar.</p>
+      <div class="contact__links">
+        <a href="https://wa.me/+5511951960240" target="_blank" class="contact__link">
+          <i class="ri-whatsapp-line" style="width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;"></i>
+          (11) 95196-0240
+        </a>
+        <a href="mailto:samuel.fagundes037@gmail.com" class="contact__link">
+          <i class="ri-mail-line" style="width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;"></i>
+          samuel.fagundes037@gmail.com
+        </a>
+        <a href="https://www.linkedin.com/in/samuel-felipe1/" target="_blank" class="contact__link">
+          <i class="ri-linkedin-line" style="width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;"></i>
+          linkedin.com/in/samuel-felipe1
+        </a>
+        <a href="https://github.com/samuelfagundes22" target="_blank" class="contact__link">
+          <i class="ri-github-line" style="width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;"></i>
+          github.com/samuelfagundes22
+        </a>
+      </div>
+    </div>
+
+    <form class="contact__form reveal" id="contactForm">
+      <div class="form__group">
+        <label class="form__label">Nome</label>
+        <input class="form__input" type="text" name="name" placeholder="Seu nome" required minlength="3">
+      </div>
+      <div class="form__group">
+        <label class="form__label">E-mail</label>
+        <input class="form__input" type="email" name="email" placeholder="seu@email.com" required>
+      </div>
+      <div class="form__group">
+        <label class="form__label">Telefone</label>
+        <input class="form__input" type="tel" name="telefone" placeholder="Ex: 11999998888" maxlength="11" inputmode="numeric">
+      </div>
+      <div class="form__group">
+        <label class="form__label">Mensagem</label>
+        <textarea class="form__textarea" name="message" rows="4" placeholder="Sua mensagem..." required minlength="10"></textarea>
+      </div>
+      <button type="submit" class="btn-send" id="btnSend">
+        <i class="ri-send-plane-line"></i> Enviar mensagem
+      </button>
+      <p id="form-status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+
+<footer>
+  <p>Desenvolvido com ♥ por <a href="#hero">Samuel Fagundes</a> · © 2026</p>
+</footer>
+
+<!-- FLOATING BADGE -->
+<div class="available-badge" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">
+  Disponível para contratação
+</div>
+
+<script>
+
+    
+  // Theme Toggle
+  const themeBtn = document.getElementById('themeBtn');
+  const html = document.documentElement;
+  const saved = localStorage.getItem('theme') || 'light';
+  html.setAttribute('data-theme', saved);
+  themeBtn.innerHTML = saved === 'dark' ? '<i class="ri-sun-line"></i>' : '<i class="ri-moon-line"></i>';
+
+  themeBtn.addEventListener('click', () => {
+    const curr = html.getAttribute('data-theme');
+    const next = curr === 'dark' ? 'light' : 'dark';
+    html.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+    themeBtn.innerHTML = next === 'dark' ? '<i class="ri-sun-line"></i>' : '<i class="ri-moon-line"></i>';
+  });
+
+  // Mobile Menu
+  function toggleMenu() {
+    document.getElementById('mobileNav').classList.toggle('open');
+  }
+
+  // CV Download
+  function baixarCV() {
+    const link = document.createElement('a');
+    link.href = 'Samuel Fagundes.pdf';
+    link.download = 'Samuel_Fagundes_CV.pdf';
+    link.click();
+  }
+
+  // Scroll Reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+
+  // Skill Bars
+  const barObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.skill__fill').forEach(bar => {
+          setTimeout(() => { bar.style.width = bar.dataset.width + '%'; }, 200);
+        });
+        barObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  document.querySelectorAll('.skills__grid').forEach(g => barObs.observe(g));
+
+  // EmailJS — envia direto para samuel.fagundes037@gmail.com
+  (function() {
+    emailjs.init('VNl8suarErODssw_o');
+
+    const form   = document.getElementById('contactForm');
+    const btn    = document.getElementById('btnSend');
+    const status = document.getElementById('form-status');
+
+    function showStatus(msg, ok) {
+      status.textContent = msg;
+      status.style.color = ok ? '#22c55e' : '#ef4444';
+    }
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nome  = form.querySelector('[name="name"]').value.trim();
+      const email = form.querySelector('[name="email"]').value.trim();
+      const tel   = form.querySelector('[name="telefone"]').value.replace(/\D/g,'');
+      const msg   = form.querySelector('[name="message"]').value.trim();
+
+      // Validações
+      if (nome.length < 3)   { showStatus('⚠️ Informe seu nome completo (mín. 3 letras).', false); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { showStatus('⚠️ Informe um e-mail válido.', false); return; }
+      if (tel && (tel.length < 10 || tel.length > 11))   { showStatus('⚠️ Telefone inválido. Use DDD + número (10 ou 11 dígitos).', false); return; }
+      if (msg.length < 10)   { showStatus('⚠️ Mensagem muito curta (mín. 10 caracteres).', false); return; }
+
+      btn.disabled = true;
+      btn.innerHTML = '<i class="ri-loader-4-line"></i> Enviando...';
+      status.textContent = '';
+
+      const templateParams = {
+        from_name:    nome,
+        from_email:   email,
+        from_telefone: tel || 'Não informado',
+        message:      msg
+      };
+
+      emailjs.send('service_rl6i3kr', 'template_vr5mf9e', templateParams)
+        .then(function() {
+          showStatus('✅ Mensagem enviada! Em breve entrarei em contato.', true);
+          form.reset();
+        }, function(error) {
+          console.error('EmailJS error:', error);
+          showStatus('❌ Erro ao enviar. Tente pelo WhatsApp ou LinkedIn.', false);
+        })
+        .finally(function() {
+          btn.disabled = false;
+          btn.innerHTML = '<i class="ri-send-plane-line"></i> Enviar mensagem';
+        });
+    });
+
+    // Máscara telefone
+    form.querySelector('[name="telefone"]')?.addEventListener('input', function() {
+      this.value = this.value.replace(/\D/g,'').slice(0,11);
+    });
+
+    // Limpa erro ao digitar
+    form.querySelectorAll('input, textarea').forEach(el => {
+      el.addEventListener('input', () => { if (status.textContent) status.textContent = ''; });
+    });
+  })();
+
+  
+  // Espera a página carregar completamente
+  window.addEventListener('load', () => {
+    const loader = document.getElementById('loader');
+    if (!loader) return;
+    
+    // Simula um pequeno delay + animação de saída
+    setTimeout(() => {
+      loader.classList.add('hidden');
+      
+      // Remove o loader do DOM depois da animação (opcional, economiza recursos)
+      setTimeout(() => {
+        loader.style.display = 'none';
+      }, 800);
+    }, 800); // você pode aumentar ou diminuir esse tempo
+  });
+
+</script>
+</body>
+</html>
