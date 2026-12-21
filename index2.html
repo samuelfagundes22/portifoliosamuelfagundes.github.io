@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samuel Fagundes - QA Júnior | Testes funcionais, exploratórios, usabilidade e automação. Formado em Ciência da Computação." />
+  <meta name="keywords" content="QA, Quality Assurance, Testes de Software, Analista de Testes, Portfólio QA" />
+  <meta property="og:image" content="profile.jpg" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Samuel Fagundes | QA Júnior / Analista de Testes</title>
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="nav__content">
+        <div class="logo"><a href="index.html">Samuel</a></div>
+        <label for="check" class="checkbox" aria-label="Abrir menu de navegação">
+          <i class="ri-menu-line"></i>
+        </label>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#qa-skills">Habilidades</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <a href="https://www.linkedin.com/in/samuel-felipe1/" target="_blank" class="contact-btn btn-linkedin">
+            <i class="ri-linkedin-fill"></i> Conecte-se
+          </a>
+          <button id="theme-toggle" class="theme-toggle-btn" aria-label="Alternar entre modo claro e escuro">
+            <i class="ri-sun-line sun-icon"></i>
+            <i class="ri-moon-line moon-icon"></i>
+          </button>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section" id="hero">
+      <div class="section__container">
+        <div class="content">
+          <p class="subtitle">Olá</p>
+          <h1 class="title">Me chamo <span>Samuel</span></h1>
+          <h2 class="tagline">Atuação em testes funcionais, validação de regras de negócio e suporte técnico, com visão analítica e foco no usuário</h2>
+          <p class="description">
+            Sou formado em Ciência da Computação, com experiência em suporte técnico e atuação focada em Quality Assurance.
+            Trabalho com testes funcionais, testes exploratórios, validação de fluxos e usabilidade, sempre com foco em qualidade, estabilidade do sistema e boa experiência do usuário.
+          </p>
+          <div class="action__btns">
+            <button class="hire__me" onclick="abrirWhatsApp()">Contrate-me</button>
+            <button class="portfolio" onclick="baixarCV()">Currículo</button>
+          </div>
+        </div>
+        <div class="image">
+          <img src="profile.jpg" alt="Foto de perfil de Samuel Fagundes - Analista de Testes QA" class="profile-photo" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos">
+      <h1 class="projetot">Projetos</h1>
+      <section class="intro-projetos">
+        <p>Olá! Gostaria de compartilhar um pouco do trabalho que venho desenvolvendo recentemente...</p>
+        <p>Cada um desses trabalhos representa um desafio superado e um aprendizado importante na minha carreira.</p>
+      </section>
+      <div class="btn-center">
+        <a href="https://github.com/samuelfagundes22" target="_blank" class="contact-btn btn-github">
+          <i class="ri-github-fill"></i> GitHub
+        </a>
+      </div>
+
+      <section class="projects-horizontal">
+        <div class="projects-track">
+          <article class="project-card">
+            <img src="img/qa.PNG" loading="lazy" alt="Projeto de QA" />
+            <h2>Testes do Formulário de Contato</h2>
+            <p>Projeto prático de QA com testes funcionais, validação de campos e documentação de bugs.</p>
+            <div class="tech-stack">Testes Manuais, Validação, Usabilidade</div>
+            <a href="https://github.com/samuelfagundes22/qa-formulario-portfolio/" target="_blank">Ver Documentação</a>
+          </article>
+          <article class="project-card">
+            <img src="img/meuptf.png" loading="lazy" alt="Website de Portfólio" />
+            <h2>Website de Portfólio</h2>
+            <p>Website pessoal para exibir projetos e habilidades.</p>
+            <div class="tech-stack">HTML, CSS, JS</div>
+            <a href="#" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+          </article>
+          <article class="project-card">
+            <img src="img/list.png" loading="lazy" alt="To-Do List" />
+            <h2>Aplicativo To-Do List</h2>
+            <p>Lista de tarefas simples e funcional.</p>
+            <div class="tech-stack">HTML, CSS, JS</div>
+            <a href="https://samuelfagundes22.github.io/lista-afazeres/" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+          </article>
+          <article class="project-card">
+            <img src="img/login.png" loading="lazy" alt="Tela de Login" />
+            <h2>Tela de Login</h2>
+            <p>Layout moderno de autenticação.</p>
+            <div class="tech-stack">HTML, CSS</div>
+            <a href="https://samuelfagundes22.github.io/login.github.io/" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+          </article>
+          <article class="project-card">
+            <img src="img/mario.png" loading="lazy" alt="Joguinho do Mario" />
+            <h2>Mario Bross</h2>
+            <p>Joguinho do Mario.</p>
+            <div class="tech-stack">HTML, CSS, JavaScript</div>
+            <a href="https://samuelfagundes22.github.io/Jogo-do-Mario/" target="_blank" rel="noopener noreferrer">Ver Projeto</a>
+          </article>
+        </div>
+        <button class="carousel-prev" aria-label="Anterior"><i class="ri-arrow-left-line"></i></button>
+        <button class="carousel-next" aria-label="Próximo"><i class="ri-arrow-right-line"></i></button>
+      </section>
+    </section>
+
+    <section id="qa-skills" class="qa-skills">
+      <h2>Habilidades em QA</h2>
+      <div class="skills-category">
+        <h3>Testes Manuais</h3>
+        <div class="skills-chips">
+          <span class="chip">Testes funcionais e exploratórios</span>
+          <span class="chip">Testes de regressão</span>
+          <span class="chip">Testes de usabilidade</span>
+        </div>
+      </div>
+      <div class="skills-category">
+        <h3>Ferramentas</h3>
+        <div class="skills-chips">
+          <span class="chip">Reporte de bugs</span>
+          <span class="chip">Homologações</span>
+          <span class="chip">Noções de HTML, CSS e JS</span>
+          <span class="chip">Postman (básico)</span>
+          <span class="chip">Jira / Trello</span>
+          <span class="chip">Noções de API</span>
+        </div>
+      </div>
+      <div class="skill-bars">
+        <div class="skill-bar">
+          <span>Testes Exploratórios</span>
+          <div class="bar">
+            <div class="progress" style="width: 95%;"></div>
+          </div>
+        </div>
+        <div class="skill-bar">
+          <span>Reporte de Bugs</span>
+          <div class="bar">
+            <div class="progress" style="width: 90%;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato">
+      <div class="contact-container">
+        <div class="contact-info">
+          <img src="profile.jpg" alt="Foto de Samuel Fagundes" class="contact-avatar" />
+          <h2>Entre em Contato</h2>
+          <p>Se você procura alguém comprometido, com visão analítica e vontade de aprender e contribuir com projetos reais, vamos conversar. Estou aberto a oportunidades em QA, suporte técnico e projetos freelance.</p>
+          <a href="https://www.linkedin.com/in/samuel-felipe1/" target="_blank" class="contact-btn">
+            <i class="ri-linkedin-fill"></i> Conecte-se
+          </a>
+        </div>
+        <div class="contact-form">
+          <h3>Vamos nos conectar</h3>
+          <form id="meuForm">
+            <div class="form-group">
+              <label for="name">Nome:</label>
+              <input type="text" id="name" name="name" required minlength="3" placeholder="Seu nome completo" />
+            </div>
+
+            <div class="form-group">
+              <label for="email">E-mail:</label>
+              <input type="email" id="email" name="email" required placeholder="seuemail@email.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="telefone">Telefone:</label>
+              <input type="tel" id="telefone" name="telefone" required pattern="\d{10,11}" maxlength="11" placeholder="Ex: 11999998888" inputmode="numeric" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Mensagem:</label>
+              <textarea id="message" name="message" rows="5" required minlength="10" placeholder="Digite sua mensagem"></textarea>
+            </div>
+
+            <button id="btnEnviar" type="submit">Enviar</button>
+            <p id="status" style="margin-top:10px;font-weight:bold;"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Samuel Fagundes © CTI | 2026</p>
+  </footer>
+
+  <script>
+    // Funções dos botões
+    function abrirWhatsApp() {
+      window.open('https://wa.me/+5511951960240?text=Olá,%20poderíamos%20marcar%20uma%20entrevista?');
+    }
+    function baixarCV() {
+      const link = document.createElement('a');
+      link.href = 'SAMUEL.pdf';
+      link.download = 'SAMUEL.pdf';
+      link.click();
+    }
+
+    // Carrossel de projetos
+    const track = document.querySelector('.projects-track');
+    const prevBtn = document.querySelector('.carousel-prev');
+    const nextBtn = document.querySelector('.carousel-next');
+    const cardWidth = document.querySelector('.project-card')?.offsetWidth + 32 || 400;
+
+    prevBtn?.addEventListener('click', () => track.scrollBy({ left: -cardWidth, behavior: 'smooth' }));
+    nextBtn?.addEventListener('click', () => track.scrollBy({ left: cardWidth, behavior: 'smooth' }));
+
+    // Dark Mode Toggle
+    const themeToggle = document.getElementById('theme-toggle');
+    const htmlRoot = document.documentElement;
+
+    if (localStorage.getItem('theme') === 'dark' || (!localStorage.getItem('theme') && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+      htmlRoot.classList.add('dark');
+    }
+
+    function toggleTheme() {
+      htmlRoot.classList.toggle('dark');
+      localStorage.setItem('theme', htmlRoot.classList.contains('dark') ? 'dark' : 'light');
+    }
+
+    themeToggle?.addEventListener('click', toggleTheme);
+
+    // Form Submission
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("meuForm");
+      const telefone = document.getElementById("telefone");
+      const status = document.getElementById("status");
+      const btn = document.getElementById("btnEnviar");
+
+      telefone.addEventListener("input", function () {
+        this.value = this.value.replace(/\D/g, "");
+      });
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+
+        if (telefone.value.length < 10) {
+          status.innerText = "Telefone deve ter 10 ou 11 números";
+          status.style.color = "red";
+          return;
+        }
+
+        btn.disabled = true;
+        status.style.color = "black";
+        status.innerText = "Enviando...";
+
+        const dados = new FormData(form);
+        dados.append("_captcha", "false");
+        dados.append("_subject", "Novo contato do site");
+
+        try {
+          const resposta = await fetch("https://formsubmit.co/ajax/sfpf17@gmail.com", {
+            method: "POST",
+            headers: {
+              "Accept": "application/json"
+            },
+            body: dados
+          });
+
+          const resultado = await resposta.json();
+
+          if (resultado.success || resposta.ok) {
+            status.innerText = "Mensagem enviada com sucesso! ✅";
+            status.style.color = "green";
+            form.reset();
+          } else {
+            status.innerText = "Erro ao enviar mensagem ❌";
+            status.style.color = "red";
+          }
+        } catch (erro) {
+          console.log(erro);
+          status.innerText = "Falha na conexão ❌";
+          status.style.color = "red";
+        }
+
+        btn.disabled = false;
+      });
+    });
+  </script>
+</body>
+
+</html>

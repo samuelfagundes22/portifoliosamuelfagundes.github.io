@@ -3,40 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Samuel Fagundes — QA Engineer, Analista de Sistemas e Desenvolvedor SaaS. Testes, homologação, suporte técnico, IA e produtos digitais." />
-  <meta property="og:title" content="Samuel Fagundes | QA Engineer & SaaS Developer" />
+  <meta name="description" content="Samuel Fagundes — Qualidade de Software e Automação com IA. Testes, homologação, documentação de bugs e ferramentas com IA em uso real." />
+  <meta property="og:title" content="Samuel Fagundes | Analista de Suporte e Qualidade de Software" />
   <meta property="og:image" content="profile.jpg" />
   <link href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css" rel="stylesheet" />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
 
 
 
-  <title>Samuel Fagundes | QA Engineer & SaaS Developer</title>
+  <title>Samuel Fagundes | Analista de Suporte e Qualidade de Software</title>
+  <meta name="claude:search" content="Portfólio pessoal de um analista de suporte e qualidade de software. Mostra experiência, competências, uso de IA no trabalho, um app de gestão para confeiteiras, projetos com prints e formulário de contato. Site de currículo online com tons creme e roxo, foto redonda no topo e modo escuro.">
   <style>
     :root {
-      --bg: #f5f3ee;
-      --surface: #edeae3;
+      --bg: #f4f7fb;
+      --surface: #e8eef7;
       --card: #ffffff;
-      --text: #1a1814;
-      --text-muted: #6b6660;
-      --primary: #1a1814;
-      --accent: #6d28d9;
-      --accent-light: #ede9fe;
-      --border: #d8d4cc;
-      --nav-bg: rgba(245, 243, 238, 0.92);
+      --text: #0f2a4d;
+      --text-muted: #55657d;
+      --primary: #0f2a4d;
+      --accent: #1d5fbf;
+      --accent-light: #e1ebfa;
+      --border: #d3ddeb;
+      --nav-bg: rgba(244, 247, 251, 0.92);
     }
 
     [data-theme="dark"] {
-      --bg: #111010;
-      --surface: #1a1918;
-      --card: #221f1e;
-      --text: #f0ece6;
-      --text-muted: #9a9490;
-      --primary: #f0ece6;
-      --accent: #7c3aed;
-      --accent-light: #2e1065;
-      --border: #2e2b29;
-      --nav-bg: rgba(17, 16, 16, 0.92);
+      --bg: #0b1422;
+      --surface: #111c2e;
+      --card: #16233a;
+      --text: #e8eef7;
+      --text-muted: #93a3b8;
+      --primary: #e8eef7;
+      --accent: #4b8fef;
+      --accent-light: #15305a;
+      --border: #24344d;
+      --nav-bg: rgba(11, 20, 34, 0.92);
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -561,7 +562,7 @@
 
     .skill__fill {
       height: 100%;
-      background: linear-gradient(90deg, var(--accent), #8b5cf6);
+      background: linear-gradient(90deg, var(--accent), #5ec8ff);
       border-radius: 100px;
       transition: width 1.5s cubic-bezier(0.4, 0, 0.2, 1);
     }
@@ -571,7 +572,7 @@
 
     .projects__grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1.5rem;
       margin-top: 3rem;
     }
@@ -588,9 +589,10 @@
 
     .project__card:hover { transform: translateY(-8px); box-shadow: 0 25px 50px rgba(0,0,0,0.1); }
 
-    .project__img {
+    .project__img { display:block;
+
       width: 100%;
-      height: 200px;
+      height: 240px;
       object-fit: cover;
       background: var(--surface);
       display: flex;
@@ -669,7 +671,25 @@
 
 
 
+    /* ── IA ── */
+    #ia { background: var(--surface); }
+    .ia__intro { color: var(--text-muted); font-size: 1.05rem; line-height: 1.8; max-width: 760px; }
+    .ia__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+    .ia__card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 2rem; transition: all 0.3s; }
+    .ia__card:hover { transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.08); border-color: var(--accent); }
+    .ia__icon { width: 52px; height: 52px; border-radius: 14px; background: var(--accent-light); color: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 1.6rem; margin-bottom: 1.2rem; }
+    .ia__where { font-size: 0.72rem; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 0.4rem; }
+    .ia__name { font-family: 'Outfit', sans-serif; font-size: 1.15rem; font-weight: 700; margin-bottom: 0.6rem; color: var(--text); }
+    .ia__card p { font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; }
+
     /* ── SAAS / PRODUTO ── */
+    .fc__brand { display:flex; align-items:center; gap:1rem; margin-bottom:1rem; }
+    .fc__brand img { width:64px; height:64px; border-radius:16px; flex-shrink:0; }
+    .fc__brand h3 { margin-bottom:0 !important; }
+    .fc__brand span { color: var(--text-muted); font-size: .95rem; }
+    .fc__btn { margin-top: 1.8rem; background: #ff6f0f; color: #fff; }
+    .fc__btn:hover { background: #e05e00; }
+
     #saas { background: var(--bg); }
 
     .saas__panel {
@@ -805,7 +825,7 @@
     [data-theme="dark"] .contact__title { color: var(--text); }
 
     .contact__text {
-      color: rgba(245, 243, 238, 0.65);
+      color: rgba(232, 238, 247, 0.7);
       font-size: 1rem;
       line-height: 1.8;
       margin-bottom: 2.5rem;
@@ -823,7 +843,7 @@
       display: flex;
       align-items: center;
       gap: 1rem;
-      color: rgba(245, 243, 238, 0.75);
+      color: rgba(232, 238, 247, 0.8);
       transition: color 0.3s;
       font-size: 0.95rem;
     }
@@ -859,7 +879,7 @@
     .form__label {
       font-size: 0.82rem;
       font-weight: 600;
-      color: rgba(245, 243, 238, 0.65);
+      color: rgba(232, 238, 247, 0.7);
       letter-spacing: 0.5px;
     }
 
@@ -891,7 +911,7 @@
     }
 
     .form__input::placeholder, .form__textarea::placeholder {
-      color: rgba(245,243,238,0.3);
+      color: rgba(232,238,247,0.35);
     }
 
     .btn-send {
@@ -911,7 +931,7 @@
       gap: 0.5rem;
     }
 
-    .btn-send:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(200,96,42,0.4); }
+    .btn-send:hover { transform: translateY(-2px); box-shadow: 0 10px 25px rgba(29,95,191,0.35); }
     .btn-send:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
 
     #form-status {
@@ -922,8 +942,8 @@
 
     /* ── FOOTER ── */
     footer {
-      background: #0a0a0a;
-      color: #888;
+      background: #081120;
+      color: #8193ab;
       text-align: center;
       padding: 2rem;
       font-size: 0.85rem;
@@ -980,6 +1000,7 @@
       .saas__panel { grid-template-columns: 1fr; gap: 3rem; }
 
       .skills__grid { grid-template-columns: 1fr 1fr; }
+      .projects__grid { grid-template-columns: 1fr; }
 
       .nav__links { display: none; }
 
@@ -1121,8 +1142,7 @@
   <button class="mobile-close" onclick="toggleMenu()"><i class="ri-close-line"></i></button>
   <a href="#hero" onclick="toggleMenu()">Início</a>
   <a href="#sobre" onclick="toggleMenu()">Sobre</a>
-  <a href="#habilidades" onclick="toggleMenu()">Habilidades</a>
-  <a href="#saas" onclick="toggleMenu()">SaaS</a>
+  <a href="#ia" onclick="toggleMenu()">IA</a>
   <a href="#projetos" onclick="toggleMenu()">Projetos</a>
   <a href="#contato" onclick="toggleMenu()">Contato</a>
 </div>
@@ -1133,8 +1153,7 @@
     <div class="logo">Samuel<span>.</span></div>
     <ul class="nav__links">
       <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#habilidades">Habilidades</a></li>
-      <li><a href="#saas">SaaS</a></li>
+      <li><a href="#ia">IA</a></li>
       <li><a href="#projetos">Projetos</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
@@ -1154,14 +1173,14 @@
   <div class="hero__grid"></div>
   <div class="hero__inner">
     <div class="hero__content reveal">
-      <div class="hero__badge">Disponível para oportunidades em QA, Suporte e Desenvolvimento</div>
+      <div class="hero__badge">Disponível para QA, Automação e IA</div>
       <h1 class="hero__name">
         Samuel
         <em>Fagundes</em>
       </h1>
-      <p class="hero__role"><strong>QA Engineer • Analista de Sistemas • Desenvolvedor SaaS</strong> — testes de sistemas, homologação, suporte técnico, prompts e soluções web modernas.</p>
+      <p class="hero__role"><strong>Qualidade de Software e Automação com IA</strong> — testes, homologação, documentação de bugs e ferramentas com IA que resolvem problemas reais do dia a dia.</p>
       <p class="hero__desc">
-        Bacharel em Ciência da Computação, pós-graduado em Desenvolvimento Multiplataforma e com experiência em suporte, QA e validação de sistemas. Estou desenvolvendo um SaaS para lanchonetes e novos produtos digitais, unindo qualidade, automação e visão de negócio.
+        Bacharel em Ciência da Computação e pós-graduado em Desenvolvimento Multiplataforma, com mais de 4 anos em suporte, testes e homologação de sistemas. Sou cofundador do Fatia Certa, app de gestão para confeiteiras, e crio ferramentas que automatizam processos com apoio de IA.
       </p>
       <div class="hero__actions">
         <button class="btn-primary" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">
@@ -1173,30 +1192,30 @@
       </div>
       <div class="hero__stats">
         <div>
-          <div class="stat__num">3+</div>
+          <div class="stat__num">4+</div>
           <div class="stat__label">Anos em tecnologia</div>
         </div>
         <div>
-          <div class="stat__num">SaaS</div>
-          <div class="stat__label">Produto em desenvolvimento</div>
+          <div class="stat__num">4</div>
+          <div class="stat__label">Projetos no portfólio</div>
         </div>
         <div>
-          <div class="stat__num">QA</div>
-          <div class="stat__label">Testes e homologação</div>
+          <div class="stat__num">IA</div>
+          <div class="stat__label">Ferramentas em uso real</div>
         </div>
       </div>
     </div>
 
     <div class="hero__image-wrap reveal">
       <div class="hero__image-frame">
-        <img src="profile.jpg" alt="Samuel Fagundes — QA Engineer e Desenvolvedor SaaS" class="hero__img" />
+        <img src="profile.jpg" alt="Samuel Fagundes" class="hero__img" />
       </div>
       <div class="hero__tags">
         <span class="tag">🔍 Testes de Sistemas</span>
         <span class="tag">🐛 Bug Report</span>
         <span class="tag">📋 Homologação</span>
-        <span class="tag">🚀 SaaS</span>
-        <span class="tag">🤖 Prompts & IA</span>
+        <span class="tag">🚀 Fatia Certa</span>
+        <span class="tag">🤖 Automação com IA</span>
       </div>
     </div>
   </div>
@@ -1211,20 +1230,20 @@
       <div class="sobre__text reveal">
         <p>Profissional com experiência em suporte técnico, testes de sistemas, homologação e análise de falhas. Minha vivência com usuários reais me ajuda a entender o impacto de cada bug no negócio e na operação.</p>
         <p>Minha abordagem combina raciocínio analítico, documentação clara e visão de produto: não busco apenas encontrar erros, mas entender a causa, registrar evidências e contribuir para sistemas mais estáveis.</p>
-        <p>Além da atuação em QA e suporte, desenvolvo projetos web e estou criando um SaaS para lanchonetes, com foco em pedidos, automação e organização operacional.</p>
+        <p>Além da atuação em QA e suporte, crio sistemas do zero com apoio de IA: sou cofundador do Fatia Certa, entreguei um cardápio digital com pedidos online para um restaurante e desenvolvi ferramentas internas que automatizam registros de atendimento e a monitoria de qualidade.</p>
       </div>
       <div class="timeline reveal">
         <div class="timeline__item">
           <div class="timeline__period">Abr/2025 → Atual</div>
-          <div class="timeline__role">Atendente de Suporte / Testes</div>
+          <div class="timeline__role">Atendente de Suporte Técnico</div>
           <div class="timeline__company">VisualSet Tecnologia</div>
-          <div class="timeline__desc">Diagnóstico técnico via acesso remoto, validação de funcionalidades, testes internos, reprodução de erros e registro de evidências para correção de bugs.</div>
+          <div class="timeline__desc">Suporte a sistemas de logística e e-commerce integrados às APIs dos Correios. Reprodução, testes manuais e documentação de bugs para o time de desenvolvimento, criação de manuais, treinamento de novos funcionários e ferramentas internas com IA.</div>
         </div>
         <div class="timeline__item">
-          <div class="timeline__period">Ago/2022 → Jun/2024</div>
-          <div class="timeline__role">Analista de Suporte</div>
-          <div class="timeline__company">Autbank Projetos</div>
-          <div class="timeline__desc">Homologação de ambientes de teste e produção, atendimento de clientes externos, consultas e análise de scripts SQL Server, suporte remoto via AnyDesk.</div>
+          <div class="timeline__period">Ago/2022 → Jul/2024</div>
+          <div class="timeline__role">Analista de Suporte de TI</div>
+          <div class="timeline__company">Autbank Projetos · setor financeiro</div>
+          <div class="timeline__desc">Homologação em ambientes de teste e produção, atendimento a clientes externos sobre acesso e falhas, análise de scripts no banco de dados e abertura de chamados de bugs com o desenvolvimento.</div>
         </div>
         <div class="timeline__item">
           <div class="timeline__period">2020 → 2023</div>
@@ -1270,9 +1289,9 @@
   
       <div class="skill__card reveal">
         <div class="skill__icon"><i class="ri-send-plane-line"></i></div>
-        <div class="skill__name">Prompts & IA</div>
-        <div class="skill__desc">Uso de IA para documentação técnica, análise de problemas, produtividade, organização e criação de soluções.</div>
-        <div class="skill__bar"><div class="skill__fill" data-width="60" style="width:0"></div></div>
+        <div class="skill__name">Automação com IA</div>
+        <div class="skill__desc">Ferramentas que automatizam processos do dia a dia, como registros de atendimento e monitoria de qualidade, além de apoio na documentação técnica.</div>
+        <div class="skill__bar"><div class="skill__fill" data-width="75" style="width:0"></div></div>
       </div>
       <div class="skill__card reveal">
         <div class="skill__icon"><i class="ri-task-line"></i></div>
@@ -1286,57 +1305,93 @@
 
 
 
+<!-- IA NO MEU TRABALHO -->
+<section id="ia" class="section">
+  <div class="section__inner">
+    <div class="section__label">Inteligência artificial</div>
+    <h2 class="section__title">IA no meu trabalho</h2>
+    <p class="ia__intro reveal">Uso IA para resolver problemas concretos: eu entendo o processo, defino como a ferramenta deve funcionar, testo com quem vai usar e corrijo até ficar confiável. Meu olhar de QA ajuda a encontrar onde a IA erra antes que o usuário encontre.</p>
+    <div class="ia__grid">
+      <div class="ia__card reveal">
+        <div class="ia__icon"><i class="ri-robot-2-line"></i></div>
+        <div class="ia__where">VisualSet · em uso</div>
+        <div class="ia__name">Registros de atendimento com IA</div>
+        <p>Extensão do Google Chrome que usa IA para montar e preencher os registros de atendimento no CRM, deixando o histórico de cada chamado mais completo e padronizado.</p>
+      </div>
+      <div class="ia__card reveal">
+        <div class="ia__icon"><i class="ri-bar-chart-box-line"></i></div>
+        <div class="ia__where">VisualSet · em uso</div>
+        <div class="ia__name">Monitoria de qualidade</div>
+        <p>Sistema que substituiu a planilha de avaliação das ligações do suporte, com critérios, pontuação, histórico, painel e contestações. Criado com apoio de IA no desenvolvimento.</p>
+      </div>
+      <div class="ia__card reveal">
+        <div class="ia__icon"><i class="ri-cake-3-line"></i></div>
+        <div class="ia__where">Fatia Certa · no ar</div>
+        <div class="ia__name">Produto construído com IA</div>
+        <p>App de gestão para confeiteiras desenvolvido com apoio de IA, do levantamento das necessidades aos testes, com React Native, Node.js e PostgreSQL.</p>
+      </div>
+      <div class="ia__card reveal">
+        <div class="ia__icon"><i class="ri-lightbulb-flash-line"></i></div>
+        <div class="ia__where">No dia a dia</div>
+        <div class="ia__name">Produtividade e documentação</div>
+        <p>IA para escrever manuais e documentação técnica, analisar problemas, organizar informações e acelerar a criação de soluções.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- SAAS / PRODUTO -->
 <section id="saas" class="section">
   <div class="section__inner">
-    <div class="section__label">Produto em desenvolvimento</div>
-    <h2 class="section__title">SaaS para lanchonetes<br>e novos produtos digitais</h2>
+    <div class="section__label">Produto no ar · Android</div>
+    <h2 class="section__title">Fatia Certa<br>gestão para confeiteiras</h2>
 
     <div class="saas__panel">
       <div class="saas__main reveal">
-        <h3>SnackFlow — gestão inteligente para lanchonetes</h3>
+        <div class="fc__brand"><img src="img/fatia-certa.png" alt="Logo do Fatia Certa"><div><h3>Fatia Certa</h3><span>Gestão para confeitarias na palma da mão</span></div></div>
         <p>
-          Estou desenvolvendo um SaaS para lanchonetes com foco em atendimento, pedidos, organização de cardápio e automação operacional. A ideia é facilitar o fluxo entre cliente, balcão e cozinha, reduzindo erros e melhorando a experiência do negócio.
+          App de gestão que criei como cofundador para confeitarias, docerias e quem vende doces por encomenda ou pronta entrega. Já está disponível para Android, com plano grátis e plano Pro, e não exige CNPJ para começar.
         </p>
 
         <div class="saas__features">
           <div class="saas__item">
-            <i class="ri-restaurant-line"></i>
-            <strong>Pedidos organizados</strong>
-            <p>Fluxo simples para registrar, acompanhar e preparar pedidos.</p>
+            <i class="ri-file-list-3-line"></i>
+            <strong>Pedidos e clientes</strong>
+            <p>Encomendas, pronta entrega, clientes e controle de fiado.</p>
           </div>
           <div class="saas__item">
-            <i class="ri-whatsapp-line"></i>
-            <strong>Atendimento via WhatsApp</strong>
-            <p>Ideias de automação para facilitar o contato com clientes.</p>
+            <i class="ri-cake-3-line"></i>
+            <strong>Precificação e estoque</strong>
+            <p>Preço pela ficha técnica e alerta de reposição de estoque.</p>
           </div>
           <div class="saas__item">
-            <i class="ri-dashboard-line"></i>
-            <strong>Painel de gestão</strong>
-            <p>Visão clara para cardápio, pedidos, status e operação.</p>
+            <i class="ri-money-dollar-circle-line"></i>
+            <strong>Financeiro e agenda</strong>
+            <p>Lucro estimado, painel de desempenho e agenda de entregas.</p>
           </div>
           <div class="saas__item">
-            <i class="ri-lightbulb-flash-line"></i>
-            <strong>Novos produtos</strong>
-            <p>Estou estudando e criando outras soluções SaaS para pequenos negócios.</p>
+            <i class="ri-code-s-slash-line"></i>
+            <strong>Tecnologia</strong>
+            <p>React Native (Expo), Node.js/Express, PostgreSQL e Railway.</p>
           </div>
         </div>
+        <a href="https://www.fatiacerta.com.br/" target="_blank" rel="noopener" class="btn-primary fc__btn">Conhecer o Fatia Certa <i class="ri-arrow-right-up-line"></i></a>
       </div>
 
       <div class="saas__mockup reveal">
         <div class="mockup__top"><span></span><span></span><span></span></div>
         <div class="mockup__row">
-          <strong>Pedido #024</strong>
-          <p>Combo artesanal + acompanhamento + bebida</p>
+          <strong>Resumo · últimos 7 dias</strong>
+          <p>Faturamento, quantidade de vendas, lucro e valores a receber.</p>
           <div class="mockup__bar"><span></span></div>
         </div>
         <div class="mockup__row">
-          <strong>Status: Em preparo</strong>
-          <p>Pedido enviado para a cozinha e atualizado no painel.</p>
+          <strong>Produtos mais vendidos</strong>
+          <p>Ranking para saber o que produzir mais.</p>
         </div>
         <div class="mockup__row">
-          <strong>Objetivo do produto</strong>
-          <p>Automatizar processos, reduzir falhas manuais e ajudar lanchonetes a venderem melhor.</p>
+          <strong>Contas a receber</strong>
+          <p>Quem ainda falta pagar, sem caderninho.</p>
         </div>
       </div>
     </div>
@@ -1351,73 +1406,59 @@
     <div class="projects__grid">
 
       <div class="project__card reveal">
-        <div class="project__img" style="background:var(--accent-light);display:flex;align-items:center;justify-content:center;">
-          <i class="ri-bug-2-line" style="font-size:4rem;color:var(--accent);"></i>
-        </div>
+        <img class="project__img" src="img/qa.PNG" alt="Tela do projeto Testes de formulário de contato" loading="lazy">
         <div class="project__body">
-          <div class="project__type">SaaS · Produto</div>
-          <div class="project__title">SnackFlow — SaaS para Lanchonetes</div>
-          <p class="project__desc">Produto em desenvolvimento para gestão de pedidos, organização de cardápio, atendimento e automação operacional para lanchonetes e pequenos negócios.</p>
+          <div class="project__type">QA · Testes</div>
+          <div class="project__title">Testes de formulário de contato</div>
+          <p class="project__desc">Plano de testes, 10 casos de teste e relatório com 4 bugs documentados, cada um com passos, resultado esperado e severidade.</p>
           <div class="project__footer">
-            <div class="project__stack">
-              <span class="stack__chip">SaaS</span>
-              <span class="stack__chip">Produto</span>
-              <span class="stack__chip">Automação</span>
-            </div>
-            <a href="#saas" class="project__link">
-              Ver <i class="ri-arrow-right-up-line"></i>
-            </a>
+            <div class="project__stack"><span class="stack__chip">Plano de testes</span><span class="stack__chip">Bug report</span><span class="stack__chip">Excel</span></div>
+            <a href="https://github.com/samuelfagundes22/qa-formulario-portfolio" target="_blank" rel="noopener" class="project__link">Ver <i class="ri-arrow-right-up-line"></i></a>
           </div>
         </div>
       </div>
 
       <div class="project__card reveal">
-        <div class="project__img" style="background:var(--surface);display:flex;align-items:center;justify-content:center;">
-          <i class="ri-window-line" style="font-size:4rem;color:var(--text-muted);"></i>
-        </div>
+        <div class="project__img" style="background:#ff6f0f;"><img src="img/fatia-certa.png" alt="Logo do Fatia Certa" style="height:150px;width:150px;border-radius:24px;"></div>
         <div class="project__body">
-          <div class="project__type">Frontend · Portfólio</div>
-          <div class="project__title">Website de Portfólio Pessoal</div>
-          <p class="project__desc">Site pessoal desenvolvido do zero para apresentar projetos e habilidades. Responsivo, com suporte a modo escuro e animações CSS.</p>
+          <div class="project__type">SaaS · Cofundador</div>
+          <div class="project__title">Fatia Certa</div>
+          <p class="project__desc">App de gestão para confeitarias e docerias, já disponível para Android: pedidos, fiado, precificação por ficha técnica, estoque e financeiro.</p>
           <div class="project__footer">
-            <div class="project__stack">
-              <span class="stack__chip">HTML</span>
-              <span class="stack__chip">CSS</span>
-              <span class="stack__chip">JS</span>
-            </div>
-            <a href="#" class="project__link">Este site <i class="ri-arrow-right-up-line"></i></a>
+            <div class="project__stack"><span class="stack__chip">React Native</span><span class="stack__chip">Node.js</span><span class="stack__chip">PostgreSQL</span></div>
+            <a href="https://www.fatiacerta.com.br/" target="_blank" rel="noopener" class="project__link">Site <i class="ri-arrow-right-up-line"></i></a>
           </div>
         </div>
       </div>
 
       <div class="project__card reveal">
-        <div class="project__img" style="background:var(--surface);display:flex;align-items:center;justify-content:center;">
-          <i class="ri-checkbox-circle-line" style="font-size:4rem;color:var(--text-muted);"></i>
-        </div>
+        <img class="project__img" src="img/terraco-aurora.jpg" alt="Ilustração do cardápio digital do Terraço Aurora" loading="lazy">
         <div class="project__body">
-          <div class="project__type">Frontend · App</div>
-          <div class="project__title">Aplicativo To-Do List</div>
-          <p class="project__desc">Lista de tarefas simples e funcional com adição, remoção e marcação de itens. Interface limpa e responsiva.</p>
+          <div class="project__type">Projeto para cliente · Entregue</div>
+          <div class="project__title">Cardápio digital Terraço Aurora</div>
+          <p class="project__desc">Sistema web para um restaurante, com cardápio digital para os clientes e recebimento de pedidos online.</p>
           <div class="project__footer">
-            <div class="project__stack">
-              <span class="stack__chip">HTML</span>
-              <span class="stack__chip">CSS</span>
-              <span class="stack__chip">JS</span>
-            </div>
-            <a href="https://samuelfagundes22.github.io/lista-afazeres/" target="_blank" class="project__link">
-              Ver <i class="ri-arrow-right-up-line"></i>
-            </a>
+            <div class="project__stack"><span class="stack__chip">Sistema web</span><span class="stack__chip">Pedidos online</span><span class="stack__chip">IA</span></div>
+            <a href="https://github.com/samuelfagundes22/PROJETO-AURORA" target="_blank" rel="noopener" class="project__link">Código <i class="ri-arrow-right-up-line"></i></a>
           </div>
         </div>
       </div>
 
-            <a href="https://samuelfagundes22.github.io/Jogo-do-Mario/" target="_blank" class="project__link">
-              Jogar <i class="ri-arrow-right-up-line"></i>
-            </a>
+      <div class="project__card reveal">
+        <div class="project__img" style="background:var(--accent-light);"><i class="ri-robot-2-line" style="font-size:4rem;color:var(--accent);"></i></div>
+        <div class="project__body">
+          <div class="project__type">Ferramentas internas · VisualSet</div>
+          <div class="project__title">Automação com IA no suporte</div>
+          <p class="project__desc">Extensão do Chrome que ajuda a montar os registros de atendimento no CRM e sistema de monitoria de qualidade das ligações, que substituiu a planilha de avaliação.</p>
+          <div class="project__footer">
+            <div class="project__stack"><span class="stack__chip">IA</span><span class="stack__chip">Extensão Chrome</span><span class="stack__chip">Dashboard</span></div>
+            
           </div>
         </div>
       </div>
 
+      
+      
     </div>
 
     <div style="text-align:center;margin-top:3rem;">
@@ -1434,7 +1475,7 @@
     <div class="reveal">
       <div class="contact__label">Contato</div>
       <h2 class="contact__title">Vamos trabalhar juntos?</h2>
-      <p class="contact__text">Estou aberto a oportunidades em QA, suporte técnico, análise de sistemas, desenvolvimento web e projetos SaaS. Se você busca alguém com visão analítica, prática com usuários reais e vontade de construir soluções, vamos conversar.</p>
+      <p class="contact__text">Estou aberto a oportunidades em QA, automação com IA, análise de sistemas e análise funcional. Se você busca alguém com visão analítica, prática com usuários reais e vontade de construir soluções, vamos conversar.</p>
       <div class="contact__links">
         <a href="https://wa.me/+5511951960240" target="_blank" class="contact__link">
           <i class="ri-whatsapp-line" style="width:38px;height:38px;border-radius:10px;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:center;font-size:1.1rem;"></i>
